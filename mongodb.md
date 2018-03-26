@@ -15,6 +15,21 @@ PS D:\montana> mongod --dbpath db
 ```
 
 ```
+> show dbs
+admin   0.000GB
+config  0.000GB
+local   0.000GB
+mytest  0.000GB
+> mongo mytest
+2018-03-26T16:29:48.440+0800 E QUERY    [thread1] SyntaxError: missing ; before statement @(shell):1:6
+> db.user.find()
+{ "_id" : ObjectId("5ab85c87ea0002467ce2023f"), "name" : "ccc", "password" : "123" }
+{ "_id" : ObjectId("5ab85dfcea0002467ce20240"), "name" : "aaac", "password" : "1232323" }
+>
+```
+
+
+```
 client  side
 Windows PowerShell
 著作權 (C) Microsoft Corporation. 著作權所有，並保留一切權利。
