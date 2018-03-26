@@ -254,3 +254,6 @@ PS D:\montana\js\mongodb_examples>
 * http://mongodb.github.io/node-mongodb-native/3.0/quick-start/quick-start/
 
 * https://docs.mongodb.com/manual/tutorial/insert-documents/
+
+* https://docs.mongodb.com/manual/mongo/
+**      mongodb manual operaton**
