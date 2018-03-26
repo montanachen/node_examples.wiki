@@ -8,10 +8,69 @@
 ## 執行
 
 ```
+server side
 PS D:\montana> mongod
 PS D:\montana> mkdir db
 PS D:\montana> mongod --dbpath db
 ```
+
+```
+client  side
+Windows PowerShell
+著作權 (C) Microsoft Corporation. 著作權所有，並保留一切權利。
+
+PS D:\montana> mongod --dbpath=/db
+2018-03-26T00:58:35.738-0700 I CONTROL  [initandlisten] MongoDB starting : pid=3552 port=27017 dbpath=/db 64-bit host=DESKTOP-QOC5V2F
+2018-03-26T00:58:35.738-0700 I CONTROL  [initandlisten] targetMinOS: Windows 7/Windows Server 2008 R2
+2018-03-26T00:58:35.738-0700 I CONTROL  [initandlisten] db version v3.6.3
+2018-03-26T00:58:35.738-0700 I CONTROL  [initandlisten] git version: 9586e557d54ef70f9ca4b43c26892cd55257e1a5
+2018-03-26T00:58:35.738-0700 I CONTROL  [initandlisten] OpenSSL version: OpenSSL 1.0.1u-fips  22 Sep 2016
+2018-03-26T00:58:35.739-0700 I CONTROL  [initandlisten] allocator: tcmalloc
+2018-03-26T00:58:35.739-0700 I CONTROL  [initandlisten] modules: none
+2018-03-26T00:58:35.739-0700 I CONTROL  [initandlisten] build environment:
+2018-03-26T00:58:35.739-0700 I CONTROL  [initandlisten]     distmod: 2008plus-ssl
+2018-03-26T00:58:35.739-0700 I CONTROL  [initandlisten]     distarch: x86_64
+2018-03-26T00:58:35.739-0700 I CONTROL  [initandlisten]     target_arch: x86_64
+2018-03-26T00:58:35.740-0700 I CONTROL  [initandlisten] options: { storage: { dbPath: "/db" } }
+2018-03-26T00:58:35.740-0700 I STORAGE  [initandlisten] exception in initAndListen: NonExistentPath: Data directory /db not found., terminating
+2018-03-26T00:58:35.740-0700 I CONTROL  [initandlisten] now exiting
+2018-03-26T00:58:35.741-0700 I CONTROL  [initandlisten] shutting down with code:100
+PS D:\montana> mongo mytest
+MongoDB shell version v3.6.3
+connecting to: mongodb://127.0.0.1:27017/mytest
+MongoDB server version: 3.6.3
+Server has startup warnings:
+2018-03-25T23:18:45.300-0700 I CONTROL  [initandlisten]
+2018-03-25T23:18:45.300-0700 I CONTROL  [initandlisten] ** WARNING: Access control is not enabled for the database.
+2018-03-25T23:18:45.301-0700 I CONTROL  [initandlisten] **          Read and write access to data and configuration is unrestricted.
+2018-03-25T23:18:45.301-0700 I CONTROL  [initandlisten]
+2018-03-25T23:18:45.301-0700 I CONTROL  [initandlisten] ** WARNING: This server is bound to localhost.
+2018-03-25T23:18:45.301-0700 I CONTROL  [initandlisten] **          Remote systems will be unable to connect to this server.
+2018-03-25T23:18:45.302-0700 I CONTROL  [initandlisten] **          Start the server with --bind_ip <address> to specify which IP
+2018-03-25T23:18:45.302-0700 I CONTROL  [initandlisten] **          addresses it should serve responses from, or with --bind_ip_all to
+2018-03-25T23:18:45.302-0700 I CONTROL  [initandlisten] **          bind to all interfaces. If this behavior is desired, start the
+2018-03-25T23:18:45.302-0700 I CONTROL  [initandlisten] **          server with --bind_ip 127.0.0.1 to disable this warning.
+2018-03-25T23:18:45.303-0700 I CONTROL  [initandlisten]
+2018-03-25T23:18:45.303-0700 I CONTROL  [initandlisten]
+2018-03-25T23:18:45.304-0700 I CONTROL  [initandlisten] ** WARNING: The file system cache of this machine is configured to be greater than 40% of the total memory. This can lead to increased memory pressure and poor performance.
+2018-03-25T23:18:45.304-0700 I CONTROL  [initandlisten] See http://dochub.mongodb.org/core/wt-windows-system-file-cache
+2018-03-25T23:18:45.304-0700 I CONTROL  [initandlisten]
+> db.user.find()
+{ "_id" : ObjectId("5ab85c87ea0002467ce2023f"), "name" : "ccc", "password" : "123" }
+{ "_id" : ObjectId("5ab85dfcea0002467ce20240"), "name" : "aaac", "password" : "1232323" }
+> db.documents.find()
+{ "_id" : ObjectId("5ab8616981a2681700ad7548"), "a" : 1 }
+{ "_id" : ObjectId("5ab8616981a2681700ad7549"), "a" : 2 }
+{ "_id" : ObjectId("5ab8616981a2681700ad754a"), "a" : 3 }
+{ "_id" : ObjectId("5ab8630e1236b91d004280b9"), "a" : 1 }
+{ "_id" : ObjectId("5ab8630e1236b91d004280ba"), "a" : 2 }
+{ "_id" : ObjectId("5ab8630e1236b91d004280bb"), "a" : 3 }
+{ "_id" : ObjectId("5ab865338c9ee11364d712ea"), "a" : 1 }
+{ "_id" : ObjectId("5ab865338c9ee11364d712eb"), "a" : 2 }
+{ "_id" : ObjectId("5ab865338c9ee11364d712ec"), "a" : 3 }
+
+```
+
 
 ```
 Windows PowerShell
