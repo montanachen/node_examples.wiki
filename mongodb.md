@@ -263,6 +263,7 @@ PS D:\montana\js\mongodb_examples>
 
 
 ## 程式
+* 2018.03.27  mongodb 的 id 為16進位的隨機碼 , 使用時須經過轉換
 
 
 ## 操作
