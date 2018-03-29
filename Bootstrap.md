@@ -6,4 +6,5 @@ http://www.runoob.com/bootstrap/bootstrap-responsive-utilities.html
 
 
 Q1 : There are many descriptions like  "{%   %}"   in  \views\*.html files ???
+
 Q2 : Why just only Create function has redirect process ?
