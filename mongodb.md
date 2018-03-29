@@ -265,6 +265,13 @@ PS D:\montana\js\mongodb_examples>
 ## 程式
 * 2018.03.27  mongodb 的 id 為16進位的隨機碼 , 使用時須經過轉換
 
+```js
+  const oId = new mongodb.ObjectID(id)
+  const posts = await userTable.find({_id: oId}).toArray() // posts[id];
+```
+
+因只會有一筆符合 , 故再對 post[0] 做處理即可
+
 
 ## 操作
 * http://mongodb.github.io/node-mongodb-native/3.0/quick-start/quick-start/
