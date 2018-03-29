@@ -3,3 +3,6 @@
 Bootstrap 以手機瀏覽為設計基礎 , 物件依視窗大小有所變動
 
 http://www.runoob.com/bootstrap/bootstrap-responsive-utilities.html
+
+
+Q1 : There are many descriptions like  "{%   %}"   in  \views\*.html files ???
