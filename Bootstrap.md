@@ -11,6 +11,8 @@ http://www.runoob.com/bootstrap/bootstrap-responsive-utilities.html
 
 麵包屑 ??
 
+DOM
+
 * Koablog program
 
 Q1 : There are many descriptions like  "{%   %}"   in  \views\*.html files ???
