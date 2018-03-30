@@ -58,3 +58,6 @@ export default new Router({
 * 測試 vue 置於 \components (與 HelloWorld.vue 相同)
 * 配合測試需開啟新網頁 http://localhost:8080/#/MyTest
 * 檔案名稱最好以駝峰式大小寫安排
+
+* 以菜鳥教程先練習 ; 再看 vue.js 官網 https://cn.vuejs.org/v2/guide/
+* Server 端為 koa  ; 瀏覽器端為 vue
