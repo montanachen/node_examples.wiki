@@ -1,5 +1,7 @@
 2018.03.30
 
+* 安裝 vue
+
 ```
 PS D:\montana> npm i --g vue-cli
 PS D:\montana> vue init webpack vueproject1
@@ -51,3 +53,5 @@ export default new Router({
 })
 
 ``` 
+
+* 修改 vue 完成後存檔時自動執行 compile , 有錯誤必須修正直到沒有錯誤訊息
