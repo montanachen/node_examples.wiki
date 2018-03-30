@@ -35,7 +35,7 @@ new Vue({
 ```
 
 
-Q2 : object 的 k & V 如何對應 ?
+Q2 : object 的 k & V 如何對應 ?  (顯示結果最前面的黑點有意義 ?)
 
 ```
     <li v-for="(v, k) in object">
