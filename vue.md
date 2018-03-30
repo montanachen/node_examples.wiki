@@ -56,7 +56,7 @@ export default new Router({
 
 * 修改 vue 完成後存檔時自動執行 compile , 有錯誤必須修正直到沒有錯誤訊息
 * 測試 vue 置於 \components (與 HelloWorld.vue 相同)
-* 配合測試需開啟新網頁 http://localhost:8080/#/MyTest
+* 配合測試需開啟新網頁 http://localhost:8080/#/MyTest     (MyTest.vue  為測試程式檔名)
 * 檔案名稱最好以駝峰式大小寫安排
 
 * 以菜鳥教程先練習 ; 再看 vue.js 官網 https://cn.vuejs.org/v2/guide/   (2.X 版)
