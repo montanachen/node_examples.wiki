@@ -1,4 +1,5 @@
 2018.03.30
+菜鳥教程 vue.js 條件語句 else-if 範例修改失敗 , N 無法顯示 ??  
 
 ```
 <!DOCTYPE html>
