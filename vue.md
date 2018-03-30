@@ -22,3 +22,32 @@ PS D:\montana> cd vueproject1
 PS D:\montana\vueproject1> npm run dev
 
 ```
+
+
+* 修改 \src\router\index.js
+
+```
+
+import Vue from 'vue'
+import Router from 'vue-router'
+import HelloWorld from '@/components/HelloWorld'
+import MyTest from '@/components/MyTest'
+
+Vue.use(Router)
+
+export default new Router({
+  routes: [
+    {
+      path: '/',
+      name: 'HelloWorld',
+      component: HelloWorld
+    },
+    {
+      path: '/MyTest',
+      name: 'MyTest',
+      component: MyTest
+    }
+  ]
+})
+
+``` 
