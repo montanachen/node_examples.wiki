@@ -1,5 +1,6 @@
 2018.03.30
-菜鳥教程 vue.js 條件語句 else-if 範例修改失敗 , N 無法顯示 ??  
+
+Q1 : 菜鳥教程 vue.js 條件語句 else-if 範例修改失敗 , N 無法顯示 ??  
 
 ```
 <!DOCTYPE html>
@@ -31,4 +32,25 @@ new Vue({
 </script>
 </body>
 </html>
+```
+
+
+Q2 : object 的 k & V 如何對應 ?
+
+```
+    <li v-for="(v, k) in object">
+    {{ k }} : {{ v }}
+    </li>
+  </ul>
+</div>
+​
+<script>
+new Vue({
+  el: '#app',
+  data: {
+    object: {
+      name: '菜鸟教程',
+      url: 'http://www.runoob.com',
+      slogan: '学的不仅是技术，更是梦想！'
+
 ```
