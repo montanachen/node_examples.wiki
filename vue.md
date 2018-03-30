@@ -55,3 +55,4 @@ export default new Router({
 ``` 
 
 * 修改 vue 完成後存檔時自動執行 compile , 有錯誤必須修正直到沒有錯誤訊息
+* 測試 vue 置於 \components (與 HelloWorld.vue 相同)
