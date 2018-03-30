@@ -24,7 +24,7 @@ PS D:\montana\vueproject1> npm run dev
 ```
 
 
-* 修改 \src\router\index.js
+* 安裝結束後 , 修改 \src\router\index.js
 
 ```
 
