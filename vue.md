@@ -1,6 +1,7 @@
 2018.03.31
 
 * 新增 vue 程式必須修改 src\router\index.js 內容 , 在 import 與 routes 兩項新增新程式的檔案名稱
+* 思考如何將 koablog 改為 vueblog
 
 
 2018.03.30
