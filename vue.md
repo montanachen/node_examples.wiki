@@ -3,8 +3,11 @@
 * 新增 vue 程式必須修改 src\router\index.js 內容 , 在 import 與 routes 兩項新增新程式的檔案名稱
 * 思考如何將 koablog 改為 vueblog
 * 養成習慣 : 查詢語法的最新版本 (桑莫)
-* 在 html  寫註解      <!-- 註解文字內容 !-->
+* 在 html  寫註解     
 
+```
+      <!-- 使用 great 會彈出兩個視窗 , 用 great() 則出現一個  !-->
+```
 
 
 2018.03.30
