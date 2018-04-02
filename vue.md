@@ -3,9 +3,12 @@
 * 以 vue 改寫 blog 程式 
 * 不須使用以往 "開啟新視窗" 的作法 , 以網頁操作
 * 分為 BlogDisp.vue (顯示所有紀錄 , 有一個 "Create" 的按鈕 [作為新增資料之用 , 按下就執行 BlogPost] ) 
+
        BlogPost.vue (在新網頁中輸入一筆新紀錄 , 有 "Save Data" 按鈕 , 按下就回 BlogDisp 畫面 , 顯示所有紀錄 [包含新增的一筆] )
+
        BlogShow.vue (在 BlogDisp 顯示的紀錄中 , 按下其中一筆則在原有網頁中顯示該筆的完整內容 , 
                並有 "Back" 按鈕 , 按下就重新顯示 BlogDisp 畫面 )
+
        BlogMain 主程式控制路由與引入前述的三個 vue ( import 與 components )
 
 
