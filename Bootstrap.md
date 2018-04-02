@@ -10,6 +10,3 @@ DOM  Document Object Model
 
 * Koablog program
 
-Q1 : There are many descriptions like  "{%   %}"   in  \views\*.html files ???
-
-Q2 : Why just only Create function has redirect process ?
