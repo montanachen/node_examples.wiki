@@ -2,8 +2,9 @@
 
 * 以 vue 改寫 blog 程式 
 * 不須使用以往 "開啟新視窗" 的作法 , 以網頁操作
-* 分為 BlogDisp.vue (顯示所有紀錄 , 有一個 "Create" 的按鈕 (作為新增資料之用 , 按下就執行)) & 
-   BlogPost 新增一筆紀錄)
+* 分為 BlogDisp.vue (顯示所有紀錄 , 有一個 "Create" 的按鈕 [作為新增資料之用 , 按下就執行 BlogPost] ) 
+       BlogPost.vue (在新網頁中輸入一筆新紀錄 , 有 "Save Data" 按鈕 , 按下就回 BlogDisp 畫面 , 顯示所有紀錄 [包含新增的一筆] )
+       BlogOnePage.vue (在 BlogDisp 顯示的紀錄中 , 按下其中一筆則在新網頁中顯示該筆的完整內容 )
 
 
 
