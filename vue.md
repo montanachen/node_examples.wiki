@@ -10,14 +10,18 @@
 * BlogShow.vue (在 BlogDisp 顯示的紀錄中 , 按下其中一筆則在原有網頁中顯示該筆的完整內容 , 並有 "Back" 按鈕 , 按下就重新顯示 BlogDisp 畫面 )
 * BlogMain 主程式控制路由與引入前述的三個 vue ( import 與 components )
 
+* BlogMain 的部分程式
 ```
   <blog-disp v-if="op==='disp'" :todos="todos" v-on:select="blogSelect"/>
   <blog-post v-if="op==='post'" v-on:post="blogPost"/>
   <blog-show v-if="op==='show'" :post="todos[todoIdx]" v-on:back="op='disp'"/>
 ```
-第一行 : 若 op 為 disp 時,則執行 BlogDisp (因命名格式 html 的 blog-disp 就是代表 vue 的 BlogDisp.vue ) , 且程式中的 todos (前) 由 "todos" 代入 ; 當捕抓到 "event事件"的內容為 "blogSelect" 後
+第一行 : 若 op 為 disp 時,則執行 BlogDisp (因命名格式 html 的 blog-disp 就是代表 vue 的 BlogDisp.vue ) , 且程式中的 todos (前) 由 "todos" 代入 ; 當捕抓到 "event事件"的內容為 "select" (該事件由 BlogDisp.vue觸發)後即執行本程式(BlogMain.vue)的 blogSelect() 函數
 
-
+* BlogDisp 的部分程式 , 將主程式 (BlogMain.vue 的 todo  陣列引入)
+```
+  props: ['todos'],
+```
 
 
 
