@@ -6,12 +6,12 @@ https://github.com/koajs/examples
 
 
 
-*2018.03.28  有關 koa  router 的參考資料
+* 2018.03.28  有關 koa  router 的參考資料
 https://gaianote.github.io/2017/04/24/koa2%E5%AD%A6%E4%B9%A0%E7%B3%BB%E5%88%97%E6%95%99%E7%A8%8B3_%E8%B7%AF%E7%94%B1%E4%B8%8Ekoa-router/
 
 
 
-*2018.03.28
+* 2018.03.28
 檔案: MyKoa.js
 
 回呼函數變數的傳遞
