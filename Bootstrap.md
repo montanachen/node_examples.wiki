@@ -8,5 +8,4 @@ http://www.runoob.com/bootstrap/bootstrap-responsive-utilities.html
 
 DOM  Document Object Model
 
-* Koablog program
 
