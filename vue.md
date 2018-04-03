@@ -48,7 +48,7 @@ x = 0 那一行將出現 undefined
   <blog-post v-if="op==='post'" v-on:post="blogPost"/>
   <blog-show v-if="op==='show'" :post="todos[todoIdx]" v-on:back="op='disp'"/>
 ```
-第一行 : 若 op 為 disp 時,則執行 BlogDisp (因命名格式 html 的 blog-disp 就是代表 vue 的 BlogDisp.vue ) , 且程式中的 todos (前) 由 "todos" 代入 ; 當捕抓到 "event事件"的內容為 "select" (該事件由 BlogDisp.vue觸發)後即執行本程式(BlogMain.vue)的 blogSelect() 函數
+第一行 : 若 op 為 disp 時,則執行 BlogDisp (因命名格式 html 的 blog-disp 就是代表 vue 的 BlogDisp.vue ) , 且程式中的 todos (前) 由 "todos" 代入 ; 當捕抓到 "event事件"的內容為 "select" (該事件由 BlogDisp.vue觸發)後即執行本程式(BlogMain.vue)的 blogSelect() 函數 ; 事件 select 只在 BlogDisp.vue 程式執行中才有效 
 
 * BlogDisp 的部分程式 , 將主程式 (BlogMain.vue 的 todo  陣列引入)
 ```
