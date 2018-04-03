@@ -1,7 +1,7 @@
 * 2018.04.03 koa examples DownLoad from 
 https://github.com/koajs/examples
 
-執行 git clone 
+在 Visual Studio Code 下執行 git clone https://github.com/koajs/examples.git
 
 
 
