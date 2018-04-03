@@ -23,6 +23,7 @@ x = 0
 let x = 5  
 ```
 x = 0 那一行將出現 undefined
+
 (3) const
 被 const 指定的變數型態不能修改
 
