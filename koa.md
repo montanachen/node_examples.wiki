@@ -1,5 +1,8 @@
-https://github.com/berwin/Blog/issues/8    (2018.04.04)
+(2018.04.04)
+
+https://github.com/berwin/Blog/issues/8    
 https://github.com/kaola-fed/blog/issues/185
+https://dotblogs.com.tw/explooosion/2017/06/05/221119
 
 * 2018.04.03 
 
