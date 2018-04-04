@@ -1,3 +1,8 @@
+# 2018.04.04 
+常用的 MongoDB 操作命令可參考 https://www.linuxprobe.com/mongodb-cmd.html
+
+
+
 # MongoDB
 
 ## 安裝
