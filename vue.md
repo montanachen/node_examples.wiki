@@ -100,7 +100,7 @@ PS D:\montana\vueproject1> npm run dev
 ```
 
 
-* 安裝結束後 , 修改 \src\router\index.js
+* 新程式完成後須修改 \src\router\index.js 才能找到相關的其他組件
 
 ```
 
