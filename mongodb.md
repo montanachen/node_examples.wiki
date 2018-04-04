@@ -1,5 +1,8 @@
 # 2018.04.04 
-常用的 MongoDB 操作命令可參考 https://www.linuxprobe.com/mongodb-cmd.html
+常用的 MongoDB 操作命令可參考 
+
+https://www.linuxprobe.com/mongodb-cmd.html
+http://dog0416.blogspot.tw/2015/08/databasemongodb-1-crud-operation-1.html
 
 
 
