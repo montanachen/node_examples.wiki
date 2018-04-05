@@ -1,3 +1,17 @@
+2018.04.05
+# 新專案  vueproject
+使用 git clone "address" 下載
+```
+PS D:\vue\montana\vue-project1> npm i --only=dev       (開發者模式 , 下載相關套件)
+PS D:\vue\montana\vue-project1> npm i                  (使用者模式)
+PS D:\vue\montana\vue-project1> npm run dev            (執行 vue)
+```
+
+執行 http://localhost:8080/#/blog                 (若無指定 listen , 則預設  8080 )
+
+
+
+
 2018.04.03
 
 * var , let , const 的差別
