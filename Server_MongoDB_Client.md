@@ -3,10 +3,18 @@
 
 
 blogServer.js 有下列 router 可對應由 client 傳過來的訊息
+
 .get('/post/list', postsList)
+
 .post('/post', postAdd)
+
 新增一筆紀錄時 , client 在 createPost (post) 以 axios.post(`http://localhost:3000/post`) 送出網址  
+
 所以 server 端對應執行 postAdd 函數
+
+在 mounted (當網頁更新後 )裡有另一個以 axios.get(`http://localhost:3000/post/list`) 送出網址
+
+故在 server 端對應出 postsList 函數
 
 -----------
 
