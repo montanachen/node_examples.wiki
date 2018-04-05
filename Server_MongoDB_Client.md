@@ -1,5 +1,15 @@
 # 2018.04.05
 
+
+
+blogServer.js 有下列 router 可對應由 client 傳過來的訊息
+.get('/post/list', postsList)
+.post('/post', postAdd)
+新增一筆紀錄時 , client 在 createPost (post) 以 axios.post(`http://localhost:3000/post`) 送出網址  
+所以 server 端對應執行 postAdd 函數
+
+-----------
+
 Server (koa) & Client (vue)
 
 vue-koablog/src/components/*.vue  (vue for Client)
