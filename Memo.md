@@ -1,6 +1,7 @@
 1. install Visual Studio Code
 
-       https://code.visualstudio.com/    
+       https://code.visualstudio.com/
+
 2. install vue-cli
        npm i --global vue-cli
                  (只須改 mocha , 其他都 Y )
