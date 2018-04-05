@@ -1,4 +1,4 @@
-#2018.04.05
+# 2018.04.05
 1. fork    可將他人 github 的專案複製到自己的 github
 2. git clone "address"    則將他人 github 的專案複製到自己的硬碟
 
