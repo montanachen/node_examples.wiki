@@ -7,8 +7,13 @@ PS D:\vue\montana\vue-project1> npm i                  (使用者模式)
 PS D:\vue\montana\vue-project1> npm run dev            (執行 vue)
 ```
 
-執行 http://localhost:8080/#/blog                 (若無指定 listen , 則預設  8080 )
-
+執行 http://localhost:8080/#/blog                
+最後兩行顯示
+```
+ DONE  Compiled successfully in 13678ms                                                                                                       08:51:22
+ I  Your application is running here: http://localhost:8080
+ (若無指定 listen , 則預設  8080 )
+```
 
 
 
