@@ -9,8 +9,8 @@ http://dog0416.blogspot.tw/2015/08/databasemongodb-1-crud-operation-1.html
 ## MongoDB
 
 ## 安裝
-* npm install mongodb --save
 * https://www.mongodb.com/download-center?jmp=nav#community
+* npm install mongodb --save    ( driver for node )
 
 
 ## 執行
