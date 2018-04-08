@@ -1,7 +1,8 @@
 # 2018.04.48
 
-Growth Hacking
-網誌平台 Medium   https://medium.com/
+*Growth Hacking
+
+*網誌平台 Medium   https://medium.com/
 
 # 2018.04.05
 
