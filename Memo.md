@@ -6,6 +6,10 @@
 
 # 2018.04.05
 
+0. install node
+
+         https://nodejs.org/en/               (9.11.1)
+
 1. install Visual Studio Code
 
        https://code.visualstudio.com/
