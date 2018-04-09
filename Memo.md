@@ -6,7 +6,7 @@
 
 # 2018.04.05
 
-0. install node
+0. install node.js
 
          https://nodejs.org/en/               (9.11.1)
 
