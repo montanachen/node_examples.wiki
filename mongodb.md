@@ -15,14 +15,21 @@ http://dog0416.blogspot.tw/2015/08/databasemongodb-1-crud-operation-1.html
 
 ## 執行
 
+server side (powershell 1)
+
 ```
-server side
 PS D:\montana> mongod
 PS D:\montana> mkdir db
 PS D:\montana> mongod --dbpath db
 ```
 
+server side (powershell 2)
+
 ```
+
+PS D:\vue\montana> mongo mytest
+> db.user.find()
+
 > show dbs
 admin   0.000GB
 config  0.000GB
@@ -37,6 +44,15 @@ mytest  0.000GB
 ```
 
 
+client side (powershell 3)
+```
+PS D:\montana\koablog> node app.js
+```
+
+瀏覽器輸入 http://localhost:3000/ 開啟網頁
+
+
+不知寫甚麼
 ```
 client  side
 Windows PowerShell
