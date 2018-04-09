@@ -15,7 +15,9 @@
        https://code.visualstudio.com/
 
 2. install vue-cli
+
        npm i --global vue-cli                 (全域安裝 ; 只須改 mocha , 其他都 Y )
+
 3. install  mongodb  (參考 mongodb 安裝)   [    mongodb-win32-x86_64-2008plus-ssl-3.6.3-signed.msi  ]
 * https://www.mongodb.com/download-center?jmp=nav#community
 * npm install mongodb --save    ( driver for node )
