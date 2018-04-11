@@ -12,7 +12,7 @@
 
 1. install Visual Studio Code
 
-       https://code.visualstudio.com/
+       https://code.visualstudio.com/    (尚須下載 git )
 
 2. install vue-cli
 
