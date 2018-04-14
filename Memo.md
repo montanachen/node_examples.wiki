@@ -10,6 +10,7 @@ PS D:\montana\vue-blog> npm run dev
 ----------
 * mongodb 一度安裝失敗 , 安裝程序中 Install MongoDB Compass 要取消勾選 , 才能正確安裝完成
 * 還要在系統路徑 PATH 當中加入 mongodb 資料夾 , 設定方法是在《控制台/系統及安全性/系統/進階系統設定/進階》 中選取環境變數，然後將 mongod 所在的路徑 (通常是 C:\Program Files\MongoDB\Server\3.6\bin )加入到《系統變數/PATH》中。
+----------
 
 
 # 2018.04.08
