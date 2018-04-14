@@ -7,6 +7,8 @@ PS D:\montana\vue-blog> npm run dev
 ```
 開啟瀏覽器輸入  http://localhost:8080/#/blog/  (終於出現正常的程式執行畫面 , 僅存於記憶體的版本)
 
+----------
+* mongodb 一度安裝失敗 , 安裝程序中 Install MongoDB Compass 要取消勾選 , 才能正確安裝完成
 
 
 
