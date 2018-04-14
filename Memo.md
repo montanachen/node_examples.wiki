@@ -12,6 +12,11 @@ PS D:\montana\vue-blog> npm run dev
 * 還要在系統路徑 PATH 當中加入 mongodb 資料夾 , 設定方法是在《控制台/系統及安全性/系統/進階系統設定/進階》 中選取環境變數，然後將 mongod 所在的路徑 (通常是 C:\Program Files\MongoDB\Server\3.6\bin )加入到《系統變數/PATH》中。
 ----------
 
+在 D:\montana> 執行  mongod --dbpath db 
+
+在 D:\montana\vue-koablog> 執行  npm run dev  
+
+在瀏覽器網址輸入  http://localhost:8080/#/blog/
 
 # 2018.04.08
 
