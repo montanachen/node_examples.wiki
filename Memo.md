@@ -1,3 +1,15 @@
+# 2018.04.14
+
+在 Visual Studio Code 下指令執行
+```
+PS D:\montana> cd vue-blog
+PS D:\montana\vue-blog> npm run dev
+```
+開啟瀏覽器輸入  http://localhost:8080/#/blog/  (終於出現正常的程式執行畫面 , 僅存於記憶體的版本)
+
+
+
+
 # 2018.04.08
 
 *Growth Hacking
