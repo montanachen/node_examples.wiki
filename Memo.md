@@ -1,3 +1,48 @@
+# 2018.04.15
+
+有使用 database 的網誌系統 ( vue_koablog )
+
+* 1.下載專案
+
+git clone https://github.com/ccckmit/montana.git
+
+cd montana
+
+* 2. 開新終端機切到 montana 執行 MongoDB 伺服器
+
+cd vue-koablog
+
+mkdir db
+
+mongod --dbpath db
+
+* 3. 開新終端機執行 web 伺服器
+
+cd vue-koablog
+
+cd server
+
+npm i
+
+npm i --only=dev
+
+node blogServer
+
+* 4. 開新終端機執行 npm run dev 進行前端開發
+
+cd vue-koablog
+
+npm i
+
+npm i --only=dev
+
+npm run dev
+
+* 5. 然後觀看 http://localhost:8080/#/Blog
+
+
+
+
 # 2018.04.14
 
 在 Visual Studio Code 下指令執行
@@ -12,11 +57,10 @@ PS D:\montana\vue-blog> npm run dev
 * 還要在系統路徑 PATH 當中加入 mongodb 資料夾 , 設定方法是在《控制台/系統及安全性/系統/進階系統設定/進階》 中選取環境變數，然後將 mongod 所在的路徑 (通常是 C:\Program Files\MongoDB\Server\3.6\bin )加入到《系統變數/PATH》中。
 ----------
 
-在 D:\montana> 執行  mongod --dbpath db 
+ 
 
-在 D:\montana\vue-koablog> 執行  npm run dev  
 
-在瀏覽器網址輸入  http://localhost:8080/#/blog/
+
 
 # 2018.04.08
 
