@@ -1,3 +1,31 @@
+# 2018.04.25
+
+有使用 database 的網誌系統 ( vue_koablog ) 操作程序
+
+* 1. powershell 1 開啟資料庫
+```
+PS D:\montana> mongod --dbpath db
+```
+
+* 2. powershell 2 啟動 server
+```
+PS D:\montana> cd vue-koablog
+PS D:\montana\vue-koablog> cd server
+PS D:\montana\vue-koablog\server> node blogServer
+http server started: http://localhost:3000
+```
+* 3. powershell 3 執行主程式
+```
+PS D:\montana> cd vue-koablog
+PS D:\montana\vue-koablog> npm run dev
+```
+* 4. powershell 4 開啟資料庫 , 確認資料表格是否正常運作
+```
+PS D:\montana> cd vue-koablog
+PS D:\montana\vue-koablog> mongo koablog
+```
+
+
 # 2018.04.15
 
 有使用 database 的網誌系統 ( vue_koablog )
