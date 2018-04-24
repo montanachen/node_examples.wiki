@@ -24,7 +24,7 @@ PS D:\montana\vue-koablog> npm run dev
 PS D:\montana> cd vue-koablog
 PS D:\montana\vue-koablog> mongo koablog
 ```
-
+* 5. 使用瀏覽器 , 網址輸入 http://localhost:8080/#/Blog
 
 # 2018.04.15
 
